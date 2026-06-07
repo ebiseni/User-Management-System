@@ -26,18 +26,22 @@ export const UserList: React.FC = () => {
       <div
         style={{
           display: "flex",
+          flexDirection: "row",
+          flexWrap: "wrap",
           justifyContent: "space-between",
           alignItems: "center",
+          gap: "20px",
           marginBottom: "32px",
           borderBottom: "1px solid #2d2d34",
           paddingBottom: "20px",
         }}
       >
-        <div>
+        <div style={{ flex: "1 1 280px" }}>
+          {" "}
           <h1
             style={{
               margin: 0,
-              fontSize: "28px",
+              fontSize: "26px",
               fontWeight: "700",
               letterSpacing: "-0.5px",
               color: "#f3f4f6",
@@ -46,7 +50,12 @@ export const UserList: React.FC = () => {
             User Management System
           </h1>
           <p
-            style={{ margin: "4px 0 0 0", color: "#9ca3af", fontSize: "14px" }}
+            style={{
+              margin: "6px 0 0 0",
+              color: "#9ca3af",
+              fontSize: "14px",
+              lineHeight: "1.4",
+            }}
           >
             Manage your system users, profiles, and routing locations.
           </p>
@@ -55,7 +64,7 @@ export const UserList: React.FC = () => {
         <button
           onClick={() => navigate("/add-user")}
           style={{
-            padding: "10px 18px",
+            padding: "12px 20px",
             backgroundColor: "#2563eb",
             color: "#ffffff",
             border: "none",
@@ -66,10 +75,16 @@ export const UserList: React.FC = () => {
             boxShadow: "0 4px 12px rgba(37, 99, 235, 0.2)",
             display: "flex",
             alignItems: "center",
+            justifyContent: "center",
             gap: "8px",
+            whiteSpace: "nowrap",
+            height: "46px",
+            flex: "1 1 auto",
+            maxWidth: "180px",
           }}
         >
-          <span>+</span> Add New User
+          <span style={{ fontSize: "18px", fontWeight: "bold" }}>+</span> Add
+          New User
         </button>
       </div>
 
